@@ -1,0 +1,6 @@
+report_month,snapshot_utc,sim_brand,host_network,asn,lines,address_range_seen
+2026-12,2026-12-05T14:22Z,Singtel,Singtel,AS45143,86,119.234.x.x
+2026-12,2026-12-05T14:22Z,Vivifi,Singtel,AS45143,38,119.234.x.x
+2026-12,2026-12-05T14:22Z,ZYM Mobile,Singtel,AS45143,1,119.234.x.x
+2026-12,2026-12-05T14:22Z,M1,M1,AS4773,29,119.56.16.x / 119.56.17.x
+2026-12,2026-12-05T14:22Z,Circles,M1,AS4773,20,119.56.16.x / 119.56.17.x

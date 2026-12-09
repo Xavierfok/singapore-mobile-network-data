@@ -1,0 +1,19 @@
+report_month,test_utc_window,carrier,radio,device_model,destination,round,download_mbit_s
+2026-12,2026-12-09T03:38Z/03:40Z,StarHub,LTE,Samsung SM-G985F,MyRepublic speedtest Singapore,1,32.0
+2026-12,2026-12-09T03:38Z/03:40Z,StarHub,LTE,Samsung SM-G985F,MyRepublic speedtest Singapore,2,35.9
+2026-12,2026-12-09T03:38Z/03:40Z,StarHub,LTE,Samsung SM-G985F,MyRepublic speedtest Singapore,3,25.8
+2026-12,2026-12-09T03:38Z/03:40Z,Singtel,LTE,Samsung SM-G985F,MyRepublic speedtest Singapore,1,26.7
+2026-12,2026-12-09T03:38Z/03:40Z,Singtel,LTE,Samsung SM-G985F,MyRepublic speedtest Singapore,2,20.3
+2026-12,2026-12-09T03:38Z/03:40Z,Singtel,LTE,Samsung SM-G985F,MyRepublic speedtest Singapore,3,18.8
+2026-12,2026-12-09T03:38Z/03:40Z,M1,LTE,Samsung SM-G991B,MyRepublic speedtest Singapore,1,26.4
+2026-12,2026-12-09T03:38Z/03:40Z,M1,LTE,Samsung SM-G991B,MyRepublic speedtest Singapore,2,21.0
+2026-12,2026-12-09T03:38Z/03:40Z,M1,LTE,Samsung SM-G991B,MyRepublic speedtest Singapore,3,23.6
+2026-12,2026-12-09T03:35Z/03:37Z,StarHub,LTE,Samsung SM-G985F,Vultr Singapore,1,17.2
+2026-12,2026-12-09T03:35Z/03:37Z,StarHub,LTE,Samsung SM-G985F,Vultr Singapore,2,17.2
+2026-12,2026-12-09T03:35Z/03:37Z,StarHub,LTE,Samsung SM-G985F,Vultr Singapore,3,16.7
+2026-12,2026-12-09T03:35Z/03:37Z,Singtel,LTE,Samsung SM-G985F,Vultr Singapore,1,12.3
+2026-12,2026-12-09T03:35Z/03:37Z,Singtel,LTE,Samsung SM-G985F,Vultr Singapore,2,16.8
+2026-12,2026-12-09T03:35Z/03:37Z,Singtel,LTE,Samsung SM-G985F,Vultr Singapore,3,16.4
+2026-12,2026-12-09T03:35Z/03:37Z,M1,LTE,Samsung SM-G991B,Vultr Singapore,1,5.8
+2026-12,2026-12-09T03:35Z/03:37Z,M1,LTE,Samsung SM-G991B,Vultr Singapore,2,12.4
+2026-12,2026-12-09T03:35Z/03:37Z,M1,LTE,Samsung SM-G991B,Vultr Singapore,3,16.4

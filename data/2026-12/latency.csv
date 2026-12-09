@@ -1,0 +1,4 @@
+report_month,test_utc_date,carrier,radio,target,pings,avg_ms,min_ms
+2026-12,2026-12-09,StarHub,LTE,8.8.8.8,10,43,15
+2026-12,2026-12-09,Singtel,LTE,8.8.8.8,10,68,27
+2026-12,2026-12-09,M1,LTE,8.8.8.8,10,59,30

@@ -1,0 +1,3 @@
+report_month,host_network,asn,lines_snapshot1,distinct_addresses_snapshot1,slash24_blocks_snapshot1,slash24_blocks_both_snapshots,shared_addresses_snapshot1,shared_addresses_snapshot2
+2026-12,Singtel,AS45143,125,123,41,42,2,5
+2026-12,M1,AS4773,49,49,2,2,0,0

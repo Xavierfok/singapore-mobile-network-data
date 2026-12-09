@@ -1,0 +1,8 @@
+{
+  "title": "Singapore Mobile Network Data",
+  "id": "KAGGLE_USERNAME/singapore-mobile-network-data",
+  "subtitle": "Monthly measurements from real Singtel, M1 and StarHub SIMs",
+  "description": "See README.md. Aggregated monthly measurements of Singapore mobile networks: exit ASNs, address concentration, address changes, download speed and latency. Published with each written report at singaporemobileproxy.com.",
+  "licenses": [{"name": "CC-BY-4.0"}],
+  "keywords": ["telecommunications", "networks", "asia"]
+}

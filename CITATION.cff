@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "Singapore mobile network data"
+type: dataset
+authors:
+  - name: "Singapore Mobile Proxy"
+    website: "https://singaporemobileproxy.com"
+license: CC-BY-4.0
+repository-code: "https://github.com/Xavierfok/singapore-mobile-network-data"
+url: "https://singaporemobileproxy.com/blog/singapore-mobile-network-report-december-2026"
+abstract: "Monthly aggregated measurements of Singapore's mobile networks taken from real SIM cards in racks in Singapore: exit networks (ASNs), address concentration, address changes, download speed and latency."
+keywords:
+  - singapore
+  - mobile networks
+  - carrier-grade NAT
+  - ASN
+  - latency
+  - telecommunications
+date-released: "2026-12-06"

@@ -1,0 +1,12 @@
+{
+  "title": "Singapore mobile network data",
+  "upload_type": "dataset",
+  "description": "<p>Monthly aggregated measurements of Singapore's mobile networks, taken from real SIM cards in racks in Singapore: exit networks (ASNs), address concentration, address changes, download speed and latency. Each month ships with a written report at singaporemobileproxy.com/blog. Individual line IP addresses are not published.</p>",
+  "creators": [{ "name": "Singapore Mobile Proxy" }],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["singapore", "mobile networks", "carrier-grade NAT", "ASN", "latency", "telecommunications"],
+  "related_identifiers": [
+    { "identifier": "https://singaporemobileproxy.com/blog/singapore-mobile-network-report-december-2026", "relation": "isDocumentedBy", "resource_type": "publication-report" }
+  ]
+}
